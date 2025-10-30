@@ -1,0 +1,17 @@
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\bin\Debug\net8.0-windows\FrameGame.exe
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\bin\Debug\net8.0-windows\FrameGame.deps.json
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\bin\Debug\net8.0-windows\FrameGame.runtimeconfig.json
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\bin\Debug\net8.0-windows\FrameGame.dll
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\bin\Debug\net8.0-windows\FrameGame.pdb
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\obj\Debug\net8.0-windows\FrameGame.Form1.resources
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\obj\Debug\net8.0-windows\FrameGame.csproj.GenerateResource.cache
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\obj\Debug\net8.0-windows\FrameGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\obj\Debug\net8.0-windows\FrameGame.AssemblyInfoInputs.cache
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\obj\Debug\net8.0-windows\FrameGame.AssemblyInfo.cs
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\obj\Debug\net8.0-windows\FrameGame.csproj.CoreCompileInputs.cache
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\obj\Debug\net8.0-windows\FrameGame.dll
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\obj\Debug\net8.0-windows\refint\FrameGame.dll
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\obj\Debug\net8.0-windows\FrameGame.pdb
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\obj\Debug\net8.0-windows\FrameGame.genruntimeconfig.cache
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\obj\Debug\net8.0-windows\ref\FrameGame.dll
+C:\Users\umutk\OneDrive\Masaüstü\FrameGame\FrameGame\FrameGame\obj\Debug\net8.0-windows\FrameGame.sourcelink.json
